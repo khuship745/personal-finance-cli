@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# SQLite database
+*.db
+
+# Test cache
+.pytest_cache/
+
+# CSV exports and backups
+*.csv
+*.backup
+*.bak
+*.pre_restore.*
